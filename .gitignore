@@ -1,0 +1,27 @@
+# 防止误提交任何个人演示文稿、PDF 或导出的媒体素材
+*.pptx
+*.ppt
+*.ppsx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.mov
+*.wmv
+
+# Python & IDE 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
